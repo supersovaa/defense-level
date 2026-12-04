@@ -7,6 +7,15 @@ description: Use in design, implementation, testing, or review to scope defensiv
 
 When considering a defensive measure, identify its axis and use the declared level for the environment or the interaction. Obtain missing levels as specified below before deciding which cases the work must cover.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 設計 | 入力検査や失敗時動作を設計する |
+| 実装 | 入力検査や失敗時動作を実装する |
+| テスト・検証 | 入力検査や失敗時動作を検証する |
+| レビュー | 防御範囲をレビューする |
+
 ## Configuration
 
 A repository using this skill declares two independent levels where it invokes the skill:
